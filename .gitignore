@@ -30,4 +30,4 @@ cache.json
 # OS
 .DS_Store
 Thumbs.db
-
+*.log
